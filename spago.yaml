@@ -1,0 +1,15 @@
+package:
+  name: markdown-it-js
+  dependencies: []
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - effect
+      - foldable-traversable
+workspace:
+  packageSet:
+    registry: 73.3.0
+  extraPackages: {}

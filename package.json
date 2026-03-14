@@ -1,0 +1,9 @@
+{
+  "name": "purescript-markdown-it-js",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "markdown-it": "^14.1.1",
+    "markdown-it-collapsible": "^2.0.2"
+  }
+}
