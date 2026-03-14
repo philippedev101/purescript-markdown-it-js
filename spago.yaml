@@ -1,6 +1,12 @@
 package:
   name: markdown-it-js
   dependencies: []
+  publish:
+    version: 0.1.0
+    license: Apache-2.0
+    location:
+      githubOwner: philippedev101
+      githubRepo: purescript-markdown-it-js
   test:
     main: Test.Main
     dependencies:
